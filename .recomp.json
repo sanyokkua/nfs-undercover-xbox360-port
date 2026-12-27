@@ -1,0 +1,26 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Need for Speed: Undercover",
+  "system": "Xbox 360",
+  "type": "recomp",
+  "original": {
+    "region": "USA",
+    "serial": "45410876",
+    "sha1": "f66cd70bab73d7635bf7558a693b651571736fa4"
+  },
+  "project": "Need for Speed Undercover for Mac",
+  "status": "playable",
+  "targets": [
+    "macOS"
+  ],
+  "toolchain": "XenonRecomp",
+  "approach": "Static recompilation of the Xbox 360 PowerPC code to C++, with an own runtime, drawn with Metal",
+  "started": "2026-12-24",
+  "maintainers": [
+    {
+      "name": "sanyokkua",
+      "link": "https://github.com/sanyokkua"
+    }
+  ],
+  "notes": "macOS on Apple Silicon, USA disc (title id 45410876) only. The first missions, chases and saves work; the career is not played to the end."
+}

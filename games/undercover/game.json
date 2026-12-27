@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "undercover",
+  "title": "Need for Speed Undercover",
+  "disc": "Need for Speed: Undercover (USA)",
+  "prefix": "UNDERCOVER",
+  "bundle_id": "io.github.sanyokkua.undercover",
+  "category": "public.app-category.racing-games",
+  "ready": true,
+  "not_ready_message": "",
+  "xex": {
+    "title_id": "0x45410876",
+    "sha256": "97ac0c072253d46458dc6d57c6609922adbd3b9658216940282c361ad575e221",
+    "edition": "USA (En, Fr, Es)",
+    "other_editions": {}
+  },
+  "frameworks": ["libSDL3.0.dylib", "libxma.dylib"],
+  "copy": ["default.xex", "Movies", "NFS"],
+  "data_files": ["*.vp6", "*.BIN", "*.HOO", "*.VER"],
+  "space_needed_mb": 7000
+}

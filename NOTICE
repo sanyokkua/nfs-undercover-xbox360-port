@@ -1,0 +1,27 @@
+Need for Speed Undercover for Mac
+Copyright (c) 2026 sanyokkua and contributors
+
+MIT license (LICENSE): this project's own code, and the porting kit's.
+
+The recompiler, tools/recomp/xenonrecomp, is XenonRecomp by hedge-dev and contributors (https://github.com/hedge-dev/XenonRecomp, MIT,
+LICENSES/MIT-XenonRecomp.txt) with our changes, which are in the porting kit's history. It is a program of its own: the installer builds it on
+the player's Mac from the source in its kit, runs it once, and nothing of it is in the game. It reads PowerPC code with GNU binutils'
+disassembler (GPL-2.0-or-later, thirdparty/disasm, LICENSES/GPL-3.0.txt), patches it with code of Xenia (https://github.com/xenia-canary/xenia-canary,
+BSD-3-Clause, XenonUtils/xex_patcher.cpp, LICENSES/BSD-xenia.txt) and unpacks the program with libmspack (LGPL-2.1,
+thirdparty/libmspack, LICENSES/LGPL-2.1.txt). What it writes uses its header (MIT) and simde (MIT). Anyone reusing this
+project's code: keep this credit, and the link to their project, with it.
+The game's sound is decoded by FFmpeg's XMA decoder (https://ffmpeg.org, LGPL-2.1-or-later, LICENSES/LGPL-2.1.txt), a small library of its own
+in the app, libxma.dylib. Its complete source, our patch and the build script are in third_party/ffmpeg, also in the installer's kit: change
+it, run build.sh and put the new library in the place of the app's.
+The runtime (engine/x360), which stands in for the console, is written here from facts about the console and the game, not from another
+project's code: engine/x360/PROVENANCE.md.
+
+
+The files listed in kit.lock come from the porting kit. Every file headed "SPDX-License-Identifier: MIT" is its own code under
+the MIT license (LICENSES/MIT.txt); vendored files keep their authors' licenses (THIRD_PARTY_NOTICES.md). The settings menu
+draws with Dear ImGui (MIT, LICENSES/MIT-imgui.txt) in Roboto Medium (Apache-2.0, LICENSES/Apache-2.0-Roboto.txt).
+Third-party libraries: THIRD_PARTY_NOTICES.md.
+
+No game code or data is part of this project or its releases: the game is built on the player's Mac from their own disc image
+of the Xbox 360 game. Need for Speed and Undercover are trademarks of Electronic Arts Inc. Xbox 360 is a trademark of Microsoft. This is an
+unofficial fan project, not affiliated with or endorsed by Electronic Arts or Microsoft.

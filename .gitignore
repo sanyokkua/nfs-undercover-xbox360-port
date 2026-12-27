@@ -1,0 +1,36 @@
+# Game data and generated code are NEVER committed: players supply their own disc, and the installer builds the rest.
+/game/
+/build/
+/gen/
+private/
+# the disc and what comes out of it
+*.iso
+*.ISO
+*.xiso
+*.xex
+*.XEX
+*.xexp
+*.xcp
+*.bin
+*.BIN
+*.wmv
+image.bin
+xex_header.bin
+# the recompiler's output
+ppc_recomp*
+ppc_func_mapping.cpp
+x360_program.cpp
+# the game's archives and movies
+*.vp6
+.DS_Store
+__pycache__/
+*.pyc
+*.log
+# frame dumps and captured shaders (game data)
+*.ppm
+*.bmp
+*.gputrace
+*.dmg
+*.dSYM/
+xcuserdata/
+*bug-report-*.zip

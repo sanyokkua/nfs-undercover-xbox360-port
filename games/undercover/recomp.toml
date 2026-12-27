@@ -1,0 +1,28 @@
+# Need for Speed Undercover: what only this game's program can tell the recompiler. mac/build_game.sh puts the paths before it, and after it the
+# helper addresses and the functions that tools/recomp/analyse.py found.
+setjmp_address = 0x82D33B70
+longjmp_address = 0x82D33550
+skip_lr = false
+skip_msr = false
+ctr_as_local = false
+xer_as_local = false
+reserved_as_local = false
+cr_as_local = false
+non_argument_as_local = false
+non_volatile_as_local = false
+[[midasm_hook]]
+name = "undercover_view_scale"          # a view's projection, before it is stored
+address = 0x823C5D60
+registers = ["r29", "f24", "f2"]
+[[midasm_hook]]
+name = "undercover_bloom"               # the bloom's strength, before the last pass gets it
+address = 0x828CDE38
+registers = ["f0"]
+[[midasm_hook]]
+name = "undercover_vignette"            # the strength of the dark corners, at the same place
+address = 0x828CDE50
+registers = ["f12"]
+[[midasm_hook]]
+name = "undercover_film_over"           # the film player asks whether its film is over
+address = 0x82869184
+registers = ["r30"]
